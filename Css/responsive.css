@@ -1,0 +1,540 @@
+@media (max-width:1450px) {
+
+
+
+    .checkbtn {
+        display: block;
+    }
+
+    .links {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        background-color: #666666c4;
+        top: 100px;
+        left: -100%;
+        text-align: center;
+        transition: all 1s;
+    }
+
+    .navbar .links .link {
+        display: block;
+    }
+
+    .linka {
+        font-size: 30px;
+    }
+
+    #check:checked~.links {
+        left: 0;
+
+    }
+
+    .header2 {
+        height: 800px;
+    }
+
+    /* .nav2 {
+        display: block;
+        text-align: center;
+    }
+
+    .img3 {
+        width: 800px;
+        height: 400px;
+        align-items: center;
+    } */
+
+    .words3 {
+        text-align: left;
+        margin-left: 10%;
+    }
+
+    .img8 {
+        width: 900px;
+        margin-left: 10%;
+        height: 300px;
+    }
+
+    .image2 {
+        display: block;
+        align-items: center;
+    }
+
+    .image5 {
+        display: block;
+        margin: auto;
+        margin-left: 50%;
+        transform: translateX(-50%);
+    }
+
+
+    .image5 img {
+        display: block;
+        margin: auto;
+    }
+
+
+    .vs2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .days {
+        display: flex;
+        width: auto;
+    }
+
+    .product {
+        width: 100%;
+        height: auto;
+        margin-bottom: 100px;
+    }
+
+    .img-l {
+        display: none;
+    }
+
+    .word-l {
+        width: 100%;
+        background-color: #4d4d4de5;
+    }
+
+    .imgs {
+        height: 300px;
+        width: 500px;
+    }
+
+    .flex-box1 {
+        padding-left: 70px;
+    }
+
+    .details {
+        display: block;
+
+    }
+
+    .word-contact {
+        width: 100%;
+        margin-bottom: 50px;
+    }
+}
+
+@media (max-width:1200px) {
+    .nav2 {
+        display: block;
+        text-align: center;
+
+    }
+
+    .img3 {
+        width: 900px;
+        height: 400px;
+        padding-left: 10%;
+    }
+
+    .img8 {
+        width: 900px;
+        height: 400px;
+    }
+
+
+
+    /* ==========================================================ABOUT================================================================== */
+    .about-team {
+        height: auto;
+        justify-content: center;
+        align-items: center;
+        padding-bottom: 50px;
+    }
+
+    .word-ab {
+        width: 60%;
+        order: 2;
+
+    }
+
+    .img-ab {
+        width: 60%;
+        order: 1;
+
+    }
+
+    .img-ab1 {
+        width: 100%;
+    }
+
+    /* ====================================================================fixture page============================================*/
+    .img-flex {
+        display: block;
+
+    }
+
+    .imgs-b {
+        width: 100%;
+    }
+
+    .blog-img3 {
+        width: 600px;
+        height: 400px;
+    }
+
+    .search {
+        width: 500px !important;
+    }
+
+
+    /* ===========================================================contact page================================================= */
+
+    .col-flex {
+        display: block !important;
+    }
+
+    .col-1 {
+        margin-bottom: 20px;
+        width: 99% !important;
+    }
+
+}
+
+/* =====================================================================contact page================================================ */
+
+
+
+@media(max-width:1000px) {
+    .nav2 {
+        display: block;
+        text-align: center;
+    }
+
+    .mans-img {
+        justify-items: center;
+    }
+
+
+
+
+
+    .product {
+        width: 100%;
+        height: auto;
+        margin-bottom: 100px;
+    }
+
+    .scroll {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    table {
+        width: 1000px;
+        border-collapse: collapse;
+    }
+
+    .post {
+        width: 100%;
+        height: auto;
+        padding-bottom: 100px;
+    }
+
+    .news2 {
+        width: 100%;
+        height: auto;
+        background-size: cover;
+        display: block;
+
+    }
+
+    .img-l {
+        display: none;
+    }
+
+    .word-l {
+        width: 100%;
+        background-color: #4d4d4de5;
+    }
+
+    .flex-box6 {
+        display: block;
+        height: auto;
+        width: 50%;
+    }
+
+    .tweets {
+        height: auto;
+        width: 100%;
+        padding-left: 30px;
+        padding-top: 35px;
+    }
+
+    .letters {
+        height: auto;
+        width: 100%;
+        padding-left: 30px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+
+    .imgs {
+        height: 400px;
+        width: 650px;
+    }
+
+    .img3 {
+        width: 870px;
+        height: 300px;
+    }
+
+    .img8 {
+        width: 750px;
+        height: 300px;
+    }
+
+    /* ===========================================================fixture page======================================================= */
+
+    .search {
+        width: 400px !important;
+    }
+
+    /* ================================================shop page============================================================ */
+
+    .shop-product-flex {
+        display: block;
+    }
+
+
+    .blog-opcation {
+        padding-left: 50px !important;
+        padding-right: 50px !important;
+    }
+
+    .shop-tshrt {
+        width: 45% !important;
+    }
+
+
+}
+
+@media(max-width:800px) {
+
+
+    .mans-img {
+        justify-items: center;
+    }
+
+
+
+
+    .numbers {
+        width: 100%;
+        height: 600px;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .flexbox {
+        margin-right: 200px;
+    }
+
+    .product {
+        width: 100%;
+        height: auto;
+        margin-bottom: 100px;
+    }
+
+    .imgs {
+        height: 300px;
+        width: 400px;
+    }
+
+    .post {
+        width: 100%;
+        height: auto;
+        padding-bottom: 100px;
+    }
+
+    .img3 {
+        width: 570px;
+        height: 300px;
+    }
+
+    .img8 {
+        width: 500px;
+        height: 300px;
+    }
+
+
+    /* ==============================================================fixture page========================================================================== */
+    .blog-img3 {
+        width: 300px;
+        height: 200px;
+    }
+
+    .search {
+        width: 280px !important;
+    }
+
+}
+
+@media(max-width:500px) {
+
+
+    .nav2 {
+        display: block;
+        text-align: center;
+    }
+
+    .img3 {
+        width: 90%;
+        height: 200px;
+    }
+
+    .words3 {
+        margin-left: 15%;
+    }
+
+    .vs1 {
+        display: block;
+        text-align: center;
+
+    }
+
+
+
+    .img8 {
+        width: 80%;
+        justify-content: 10px;
+        height: 200px;
+
+    }
+
+    .img9 {
+        margin-bottom: 40px;
+    }
+
+
+    .mans1 {
+        display: block;
+    }
+
+    .header2 {
+        height: 900px;
+    }
+
+    .product {
+        width: 100%;
+        height: auto;
+        margin-bottom: 100px;
+    }
+
+    .imgs {
+        height: 270px;
+        width: 290px;
+    }
+
+    .post {
+        width: 100%;
+        height: auto;
+        padding-bottom: 100px;
+    }
+
+
+    .logo-img {
+        width: 150px;
+    }
+
+
+    /* ==============================================================fixture page========================================================================== */
+    .blog-img3 {
+        width: 200px !important;
+        height: 150px;
+    }
+
+    .search {
+        width: 150px !important;
+    }
+
+    .img-flex1 {
+        display: block;
+    }
+
+    .blog {
+        width: 100%;
+        margin-right: 30px;
+    }
+}
+
+/* ===================================================================================fixture page========================================= */
+@media(max-width:1700px) {
+    .black-img {
+        display: block;
+    }
+
+    .Category {
+        width: 100%;
+        padding-left: 90px;
+    }
+
+    .imgs-b {
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* .img-flex {
+        padding-left: 100px;
+    } */
+
+
+    .search {
+        width: 600px;
+    }
+
+
+
+    .Categories1 {
+        width: 55%;
+        height: auto;
+        padding-bottom: 30px;
+        justify-content: center;
+        margin-bottom: 70px;
+    }
+
+    .shop-tshrt {
+        width: 100%;
+    }
+
+    .shop-product-flex {
+        justify-content: center;
+    }
+
+
+
+    .icon-flex {
+        /* background-color: #4d4d4de5; */
+        width: 100%;
+        justify-content: center;
+    }
+
+    .blog-opcation {
+        padding-left: 220px;
+        padding-right: 220px;
+    }
+
+    /* ================================================================================contact page================================================= */
+
+    .col-1 {
+        width: 356px;
+    }
+
+
+    .get-in-tauch {
+        width: 100% !important;
+    }
+
+
+
+
+}
